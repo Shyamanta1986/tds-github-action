@@ -1,0 +1,21 @@
+name: My First GitHub Action
+
+on:
+  push:
+    branches:
+      - main
+  workflow_dispatch:
+
+jobs:
+  greet:
+    runs-on: ubuntu-latest
+    
+    steps:
+      - name: 25ds1000085@ds.study.iitm.ac.in
+        run: echo "Hello, world! This is my GitHub Action."
+      
+      - name: Show current date
+        run: date
+      
+      - name: Success message
+        run: echo "Action completed successfully!"
